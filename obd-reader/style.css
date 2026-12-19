@@ -213,3 +213,4 @@ footer nav a{color:var(--muted)}
 .madeby{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:7px 12px 7px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--muted);font-size:13px;font-weight:500;transition:border-color .15s,background .15s}
 .madeby:hover{text-decoration:none;border-color:rgba(217,119,87,.45);background:rgba(217,119,87,.08)}
 .madeby img{height:18px;width:auto}
+footer nav{flex-wrap:wrap;row-gap:8px}
